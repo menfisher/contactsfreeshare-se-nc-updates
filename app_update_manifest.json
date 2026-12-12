@@ -1,0 +1,23 @@
+{
+  "format": "contactsfreeshare.app_update.v1",
+  "latest_version": "1.268",
+  "edition": "single-editor",
+  "release_date": "2026-12-11",
+  "notes": "Hyphenated CONTACTS lists such as Wake Forest - Spanish and Franklin - GA Workers pair with their meetings and sit 1/16 inch above the footer.",
+  "packages": {
+    "mac": {
+      "label": "Mac",
+      "filename": "ContactsFreeShare-SingleEditor-1.268-mac.zip",
+      "download_url": "ContactsFreeShare-SingleEditor-1.268-mac.zip",
+      "file_id": "",
+      "mime_type": "application/zip"
+    },
+    "windows": {
+      "label": "Windows",
+      "filename": "ContactsFreeShare-SingleEditor-1.268-windows.zip",
+      "download_url": "ContactsFreeShare-SingleEditor-1.268-windows.zip",
+      "file_id": "",
+      "mime_type": "application/zip"
+    }
+  }
+}
